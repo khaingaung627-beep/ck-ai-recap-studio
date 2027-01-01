@@ -42,8 +42,7 @@ small{color:#aaa}
 <div class="card">
 <h3>✨ AI Tools</h3>
 <div class="menu">
-<div class="item">📝<p>Subtitle</p></div>
-<div class="item">🎙️<p>AI Voice</p></div>
+<div class="item" onclick="openSubtitle()">📝<p>Subtitle</p></div>
 <div class="item">🤖<p>AI Recap</p></div>
 <div class="item">🎞️<p>Export</p></div>
 </div>
@@ -64,6 +63,8 @@ const url=document.getElementById('url').value.trim();
 if(!url){alert('Video Link ထည့်ပါ');return;}
 alert('Video Link ကို နောက်အဆင့်တွင် ချိတ်ဆက်ပါမည်။');
 }
-</script>
+  function openSubtitle(){
+  alert('မြန်မာစာတန်းထိုး Feature ကို စတင်အသုံးပြုနိုင်ပါပြီ။');
+}</script>
 </body>
 </html>
